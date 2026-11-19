@@ -85,14 +85,14 @@
    Change a variable once here, and every place that uses it changes. */
 :root {
     /* ----- Your assistant's main colors ----- */
-    --primary-color: #4721a7;   /* Main brand color (deep violet). Used in the header gradient, user message bubbles, buttons, the outline around a box you click into, and the 1st typing dot. */
+    --primary-color: #76126d;   /* Main brand color (deep violet). Used in the header gradient, user message bubbles, buttons, the outline around a box you click into, and the 1st typing dot. */
     --secondary-color: #0f050d; /* Partner color (almost black). It is the second half of every gradient (header, user bubbles, buttons) and the 2nd typing dot. Try a bright color like #e05cc8 (pink) for a bolder look. */
     --accent: #ffd166;          /* Highlight color (sunny yellow). Used for headings inside the bot's replies and the 3rd typing dot. */
 
     /* ----- Backgrounds & text ----- */
     --background: #0f1030;      /* The color behind the whole page (dark navy). */
-    --surface: #1b1d44;         /* The color of the big cards: the chat box. */
-    --surface-2: #262a5a;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
+    --surface: #661f69;         /* The color of the big cards: the chat box. */
+    --surface-2: #c78adf;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
     --text-primary: #f2f1ff;    /* Main text color (almost white). If you make the backgrounds light, make this dark! */
     --text-secondary: #a7abdb;  /* Softer text color (light lavender) for labels and small notes. */
 
@@ -105,7 +105,7 @@
        3. Search "Picture version" and uncomment the two rules under it
           (one for the top badge, one for the bot's messages).
        To go back to an emoji, undo all three steps. */
-    --bot-face: url("assets/OIP.jpeg"); /* Your picture: the folder name, a slash, then the file name. */
+    --bot-face: url("assets/cat.png"); /* Your picture: the folder name, a slash, then the file name. */
 
     /* ----- Motion ----- */
     --transition-speed: 0.25s;  /* How fast things smoothly change, like a button lifting when you hover over it. Bigger = slower (try 0.6s). */
@@ -131,7 +131,7 @@
 
 /* body is the whole visible page. */
 body {
-    font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; /* The font for all text. The browser uses the first one it has. Nunito is loaded from Google Fonts in index.html; the others are backups. */
+    font-family: 'Nunito', 'Segoe UI', system-ui, '', Times 'Courier New', 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, monospace, serif; /* The font for all text. The browser uses the first one it has. Nunito is loaded from Google Fonts in index.html; the others are backups. */
     color: var(--text-primary);  /* Default text color for the whole page. */
     line-height: 1.6;            /* Space between lines of text: 1.6 times the text size. Bigger = airier. */
     min-height: 100vh;           /* The page is always at least as tall as the browser window. */
@@ -192,8 +192,8 @@ body {
     width: 74px;                /* Width of the circle. */
     height: 74px;               /* Height of the circle. Keep it the same as the width so it stays round. */
     margin-bottom: 0.75rem;     /* Space between the circle and the title below it. */
-    font-size: 2.4rem;          /* Size of the emoji face. */
-    border-radius: 50%;         /* Rounds the corners all the way, turning the square into a circle. Try 20% for a rounded square. */
+    font-size: 3in;          /* Size of the emoji face. */
+    border-radius: 20%;         /* Rounds the corners all the way, turning the square into a circle. Try 20% for a rounded square. */
     background: rgba(255, 255, 255, 0.16); /* A see-through white fill. */
     box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.35), 0 8px 20px rgba(0, 0, 0, 0.3); /* Two shadows: "inset" draws a 2px white ring on the inside edge; the second is a soft dark shadow underneath. */
     animation: float 4s ease-in-out infinite; /* Runs the "float" animation below so the badge gently bobs up and down. */
@@ -212,6 +212,7 @@ body {
 .header__badge::before {
     content: "";
     width: 100%;
+
     height: 100%;
     border-radius: 50%;
     background-image: var(--bot-face);
