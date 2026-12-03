@@ -39,7 +39,7 @@ Line 108 gets commented out.
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    background-image: var(--bot-face);
+    -image: var(--bot-face);
     background-size: cover;
     background-position: center;
 } */
